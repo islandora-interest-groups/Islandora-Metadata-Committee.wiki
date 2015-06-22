@@ -1,0 +1,1 @@
+Here will be a list and links to documentation (internal or external) for external metadata tools (use that term as broadly as possible) for metadata work in Islandora.
