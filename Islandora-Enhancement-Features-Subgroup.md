@@ -9,8 +9,8 @@ _Open To Everyone, just add your name and contribute_
 - Christina Harlow, charlow@utk.edu
 
 ### Deliverables
-_Put some preliminary goals for the group here_
-
+- Review Microdata existing work - expand with commits, use cases, documentation (see below)
+- Review XML Forms. Decide how this group can/will contribute.
 
 ### Use Cases/User Stories
 _Use the [Use Case format provided here](https://github.com/Islandora/Islandora-Fedora4-Interest-Group/wiki/Use-Case-template)_
