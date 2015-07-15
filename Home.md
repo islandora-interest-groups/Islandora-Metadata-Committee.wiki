@@ -9,7 +9,7 @@ If you would like to propose a new subgroup, please email one of the conveners o
 - [[Metadata Tools|Metadata Tools Subgroup]]
 - [[Investigate Enhancement Features (including XML Forms, Microdata)|Islandora Enhancement Features Subgroup]]
 - [[Fedora 4 Metadata (PCDM, Linked Open Data, etc.)|Fedora4 Metadata Subgroup]]
-  - Special note: there already exists an [Islandora Fedora 4 Group|https://github.com/Islandora/Islandora-Fedora4-Interest-Group]. The Fedora 4 Metadata Subgroup should serve as a place to collect metadata-specific work, information, goals, documentation, etc that can then be given to the Fedora 4 Group. Depending on the direction this group goes in, it may be folded into the Fedora 4 group or made into a more general 'Linked Open Data' subgroup at a future date.
+  - Special note: there already exists an [Islandora Fedora 4 Group](https://github.com/Islandora/Islandora-Fedora4-Interest-Group). The Fedora 4 Metadata Subgroup should serve as a place to collect metadata-specific work, information, goals, documentation, etc that can then be given to the Fedora 4 Group. Depending on the direction this group goes in, it may be folded into the Fedora 4 group or made into a more general 'Linked Open Data' subgroup at a future date.
 - [[Hydra Compatibility|Islandora - Hydra Compatibility Subgroup]]
 - [[Metadata Best Practices (Profiles, Documentation, Mappings, etc.)|Islandora Metadata Best Practices Subgroup]]
 - [[Authorities|Authorities Subgroup]]
