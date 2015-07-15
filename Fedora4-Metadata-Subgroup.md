@@ -7,7 +7,7 @@ To be decided. For now, post all feedback for this group to the [Islandora Googl
 ### Members
 _Open To Everyone, just add your name and contribute_
 - Christina Harlow, charlow@utk.edu
-- Kim Pham [@tolloid](twitter.com/tolloid), kim.pham@utoronto.ca
+- Kim Pham [@tolloid](http://twitter.com/tolloid), kim.pham@utoronto.ca
 
 ### Deliverables
 _Put some preliminary goals for the group here_
