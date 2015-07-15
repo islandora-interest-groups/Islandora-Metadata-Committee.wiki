@@ -1,1 +1,0 @@
-This is a page to list, link to, and expand upon the documentation for existing Islandora metadata tools.
