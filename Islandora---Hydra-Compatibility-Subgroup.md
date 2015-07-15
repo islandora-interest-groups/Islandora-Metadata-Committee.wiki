@@ -13,7 +13,8 @@ _Open To Everyone, just add your name and contribute_
 _Put some preliminary goals for the group here_
 
 * Collaborate with the [Hydra Rights Metadata Subgroup](https://wiki.duraspace.org/display/hydra/Rights+Metadata+Subgroup)
-* Identify community stakeholders and sprint contributors for the Fedora 4 [WebAccessControl Authorization Delegate](https://wiki.duraspace.org/display/FF/Design+-+WebAccessControl+Authorization+Delegate).
+* Identify community stakeholders and sprint contributors for the Fedora 4 [WebAccessControl Authorization Delegate](https://wiki.duraspace.org/display/FF/Design+-+WebAccessControl+Authorization+Delegate)
+* Identify community stakeholders for [PCDM](https://github.com/duraspace/pcdm/wiki)
 
 
 ### Use Cases/User Stories
