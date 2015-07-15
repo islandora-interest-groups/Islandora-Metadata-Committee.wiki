@@ -1,0 +1,19 @@
+### Scope
+This subgroup looks to create best practice documents for Islandora (and perhaps more broadly) Metadata work. This can include but is not limited to metadata application profiles, data dictionaries, mappings, etc.
+
+### Communication
+To be decided. For now, post all feedback for this group to the [Islandora Google Group](https://groups.google.com/forum/#!forum/islandora).
+
+### Members
+_Open To Everyone, just add your name and contribute_
+- Christina Harlow, charlow@utk.edu
+
+### Deliverables
+_Put some preliminary goals for the group here_
+
+
+### Use Cases/User Stories
+_Use the [Use Case format provided here](https://github.com/Islandora/Islandora-Fedora4-Interest-Group/wiki/Use-Case-template)_
+
+### Documentation
+_Any other general subgroup documentation should go here._
