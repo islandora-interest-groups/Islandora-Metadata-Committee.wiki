@@ -7,9 +7,13 @@ To be decided. For now, post all feedback for this group to the [Islandora Googl
 ### Members
 _Open To Everyone, just add your name and contribute_
 - Christina Harlow, charlow@utk.edu
+- Nick Ruest, York University
 
 ### Deliverables
 _Put some preliminary goals for the group here_
+
+* Collaborate with the [Hydra Rights Metadata Subgroup](https://wiki.duraspace.org/display/hydra/Rights+Metadata+Subgroup)
+* Identify community stakeholders and sprint contributors for the Fedora 4 [WebAccessControl Authorization Delegate](https://wiki.duraspace.org/display/FF/Design+-+WebAccessControl+Authorization+Delegate).
 
 
 ### Use Cases/User Stories
