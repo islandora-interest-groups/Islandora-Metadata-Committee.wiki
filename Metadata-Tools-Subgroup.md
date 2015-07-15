@@ -9,7 +9,7 @@ _Open To Everyone, just add your name and contribute_
 - Christina Harlow, charlow@utk.edu
 
 ### Deliverables
-_Put some preliminary goals for the group here. These may change over time._
+_Put some preliminary goals for the group here_
 - 
 
 ### Use Cases/User Stories
