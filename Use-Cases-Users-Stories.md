@@ -1,8 +1,5 @@
-Collect user stories and uses cases here for Metadata in Islandora. Put under a specific subgroup if applicable; add subgroups if missing.
+This page should contain general/high-level, metadata-related use cases that don't fit under existing groups/subgroups. 
 
-##General
+Put use cases and user stories on the page for a specific subgroup if applicable, except for Fedora 4 use cases, which should go (here)[https://github.com/Islandora/Islandora-Fedora4-Interest-Group/issues]. 
 
-##Fedora 4/Linked Open Data
-
-##Tools
-
+Use this template for adding use cases: https://github.com/Islandora/Islandora-Fedora4-Interest-Group/wiki/Use-Case-template
