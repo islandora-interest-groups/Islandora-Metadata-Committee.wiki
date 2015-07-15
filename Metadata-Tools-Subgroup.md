@@ -5,17 +5,17 @@ Review, document and help develop existing or proposed tools for metadata creati
 To be decided. For now, post all feedback for this group to the [Islandora Google Group](https://groups.google.com/forum/#!forum/islandora).
 
 ### Members
-*Open To Everyone, just add your name and contribute*
+_Open To Everyone, just add your name and contribute_
 - Christina Harlow, charlow@utk.edu
 
 ### Deliverables
-*Put some preliminary goals for the group here. These may change over time.*
+_Put some preliminary goals for the group here. These may change over time._
 - 
 
 ### Use Cases/User Stories
-*Use the [Use Case format provided here](https://github.com/Islandora/Islandora-Fedora4-Interest-Group/wiki/Use-Case-template)*
+_Use the [Use Case format provided here](https://github.com/Islandora/Islandora-Fedora4-Interest-Group/wiki/Use-Case-template)_
 
 ### Documentation
-*Any other general subgroup documentation should go here.*
+_Any other general subgroup documentation should go here._
 
 
