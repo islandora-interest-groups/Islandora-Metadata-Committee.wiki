@@ -1,1 +1,0 @@
-Here will be discussions of the existing Hydra metadata documentation, as well as what can be reused, expanded upon, or guide metadata discussions/work in Islandora.
