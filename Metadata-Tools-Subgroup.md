@@ -10,7 +10,7 @@ _Open To Everyone, just add your name and contribute_
 
 ### Deliverables
 _Put some preliminary goals for the group here_
-- 
+
 
 ### Use Cases/User Stories
 _Use the [Use Case format provided here](https://github.com/Islandora/Islandora-Fedora4-Interest-Group/wiki/Use-Case-template)_
