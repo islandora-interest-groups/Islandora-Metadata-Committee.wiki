@@ -8,6 +8,7 @@ To be decided. For now, post all feedback for this group to the [Islandora Googl
 _Open To Everyone, just add your name and contribute_
 - Christina Harlow, charlow@utk.edu
 - Mike Nason, michael.nason@gmail.com
+- Chris Stanton, cstanton@metro.org
 
 ### Deliverables
 _Put some preliminary goals for the group here_
