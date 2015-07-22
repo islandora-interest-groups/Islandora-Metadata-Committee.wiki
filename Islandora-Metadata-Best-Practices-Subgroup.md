@@ -9,6 +9,7 @@ _Open To Everyone, just add your name and contribute_
 - Christina Harlow, charlow@utk.edu
 - Mike Nason, michael.nason@gmail.com
 - Chris Stanton, cstanton@metro.org
+- Martha Tenney, mtenney@barnard.edu
 
 ### Deliverables
 _Put some preliminary goals for the group here_
