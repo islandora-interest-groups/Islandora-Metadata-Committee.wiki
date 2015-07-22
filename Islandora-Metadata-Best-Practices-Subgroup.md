@@ -10,6 +10,7 @@ _Open To Everyone, just add your name and contribute_
 - Mike Nason, michael.nason@gmail.com
 - Chris Stanton, cstanton@metro.org
 - Martha Tenney, mtenney@barnard.edu
+- Emily Toner, tonerem@bc.edu
 
 ### Deliverables
 _Put some preliminary goals for the group here_
