@@ -9,6 +9,7 @@ _Open To Everyone, just add your name and contribute_
 - Christina Harlow, charlow@utk.edu
 - Mike Nason, michael.nason@gmail.com
 - Chris Stanton, cstanton@metro.org
+- Jennifer Eustis, jennifer.eustis@uconn.edu
 
 ### Deliverables
 _Put some preliminary goals for the group here_
