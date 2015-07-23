@@ -9,6 +9,7 @@ _Open To Everyone, just add your name and contribute_
 - Christina Harlow, charlow@utk.edu
 - Nick Ruest, York University
 - Martha Tenney, Barnard College, mtenney@barnard.edu
+- Felicity Dykas, dykasf@missouri.edu
 
 ### Deliverables
 _Put some preliminary goals for the group here_
