@@ -11,6 +11,7 @@ _Open To Everyone, just add your name and contribute_
 - Chris Stanton, cstanton@metro.org
 - Martha Tenney, mtenney@barnard.edu
 - Emily Toner, tonerem@bc.edu
+- Felicity Dykas, dykasf@missouri.edu
 
 ### Deliverables
 _Put some preliminary goals for the group here_
