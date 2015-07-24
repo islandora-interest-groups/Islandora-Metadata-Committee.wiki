@@ -13,6 +13,7 @@ _Open To Everyone, just add your name and contribute_
 - Emily Toner, tonerem@bc.edu
 - Felicity Dykas, dykasf@missouri.edu
 - Jennifer Eustis, jennifer.eustis@uconn.edu
+- Michael Bolam, mrbst20@pitt.edu
 
 ### Deliverables
 _Put some preliminary goals for the group here_
