@@ -9,6 +9,7 @@ _Open To Everyone, just add your name and contribute_
 - Christina Harlow, charlow@utk.edu
 - Mike Nason, michael.nason@gmail.com
 - Jennifer Eustis, jennifer.eustis@uconn.edu
+- Michael Bolam, mrbst20@pitt.edu
 
 ### Deliverables
 - Review Microdata existing work - expand with commits, use cases, documentation (see below)
