@@ -12,6 +12,7 @@ _Open To Everyone, just add your name and contribute_
 - Martha Tenney, mtenney@barnard.edu
 - Emily Toner, tonerem@bc.edu
 - Felicity Dykas, dykasf@missouri.edu
+- Jennifer Eustis, jennifer.eustis@uconn.edu
 
 ### Deliverables
 _Put some preliminary goals for the group here_
