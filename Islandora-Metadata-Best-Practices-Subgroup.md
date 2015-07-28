@@ -2,7 +2,8 @@
 This subgroup looks to create best practice documents for Islandora (and perhaps more broadly) Metadata work. This can include but is not limited to metadata application profiles, data dictionaries, mappings, etc.
 
 ### Communication
-To be decided. For now, post all feedback for this group to the [Islandora Google Group](https://groups.google.com/forum/#!forum/islandora).
+Here is a doodle poll to decide a time next week for a kick-off Google Hangouts: http://doodle.com/yf6z8qq9yr8hyxbq
+Post all feedback for this group to the [Islandora Google Group](https://groups.google.com/forum/#!forum/islandora).
 
 ### Members
 _Open To Everyone, just add your name and contribute_
