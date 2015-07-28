@@ -1,5 +1,11 @@
-## Contents
-
+#### Contents
+* [Scope](##Scope)
+* [Communication](##Communication)
+* [Members](##Members)
+* [Deliverables](##Deliverables)
+* [Use Cases](##Use Cases)
+* [Documentation](##Documentation)
+* [List of Tools](### Tools along with existing documentation and best practices list (draft))
 
 ## Scope
 Review, document and help develop existing or proposed tools for metadata creation, enhancement, remediation, etc. These are tools that exist outside of Islandora - for working on existing Islandora tools for metadata work, see [[this subgroup|Islandora Enhancement Features Subgroup]]
@@ -78,4 +84,3 @@ _This will probably be moved to another page or shared (Google?) spreadsheet at 
 |           |          |                   |                      |                      |
 |           |          |                   |                      |                      |
 |           |          |                   |                      |                      |
-
