@@ -28,4 +28,4 @@ _Use the [Use Case format provided here](https://github.com/Islandora/Islandora-
 _Any other general subgroup documentation should go here._
 
 ### Tools along with existing documentation and best practices list (draft)
-
+_Tool name -- URL -- Short Description -- Documentation URL(s) -- Best Practice URL(s)_
