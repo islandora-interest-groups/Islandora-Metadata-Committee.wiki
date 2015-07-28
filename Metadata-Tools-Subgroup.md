@@ -2,7 +2,8 @@
 Review, document and help develop existing or proposed tools for metadata creation, enhancement, remediation, etc. These are tools that exist outside of Islandora - for working on existing Islandora tools for metadata work, see [[this subgroup|Islandora Enhancement Features Subgroup]]
 
 ### Communication
-To be decided. For now, post all feedback for this group to the [Islandora Google Group](https://groups.google.com/forum/#!forum/islandora).
+Google Hangouts video call, noon EST, July 28, 2015. Ask Christina (cmharlow@gmail.com) if you're interested in joining.
+Post all feedback for this group to the [Islandora Google Group](https://groups.google.com/forum/#!forum/islandora).
 
 ### Members
 _Open To Everyone, just add your name and contribute_
@@ -12,7 +13,7 @@ _Open To Everyone, just add your name and contribute_
 - Jennifer Eustis, jennifer.eustis@uconn.edu
 
 ### Deliverables
-_Put some preliminary goals for the group here_
+To be determined at first meeting.
 
 
 ### Use Cases/User Stories
