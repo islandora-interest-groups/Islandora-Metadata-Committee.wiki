@@ -30,4 +30,6 @@ _Any other general subgroup documentation should go here._
 ### Tools along with existing documentation and best practices list (draft)
 _Tool name -- URL -- Short Description -- Documentation URL(s) -- Best Practice URL(s)_
 
-LODRefine -- https://github.com/sparkica/LODRefine -- OpenRefine with some Linked Open Data extensions baked in. -- Original creator/contributor no longer supporting. See DERI for documentation of some extensions: http://refine.deri.ie/ -- none as of yet
+* LODRefine -- https://github.com/sparkica/LODRefine -- OpenRefine with some Linked Open Data extensions baked in. -- Original creator/contributor no longer supporting. See DERI for documentation of some extensions: http://refine.deri.ie/ -- none as of yet
+*
+
