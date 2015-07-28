@@ -1,16 +1,16 @@
 #### Contents
-* [Scope](## Scope)
-* [Communication](##Communication)
-* [Members](##Members)
-* [Deliverables](##Deliverables)
-* [Use Cases](##Use Cases)
-* [Documentation](##Documentation)
-* [List of Tools](### Tools along with existing documentation and best practices list (draft))
+* Scope
+* Communication
+* Members
+* Deliverables
+* Use Cases
+* Documentation
+* List of Tools
 
-## Scope
+##Scope
 Review, document and help develop existing or proposed tools for metadata creation, enhancement, remediation, etc. These are tools that exist outside of Islandora - for working on existing Islandora tools for metadata work, see [[this subgroup|Islandora Enhancement Features Subgroup]]
 
-## Communication
+##Communication
 Starting on September 29th at Noon EST, every 2 weeks there will be a face to face (online) meeting of this working group. A link to hangout or video call service will be here. 
 Communication is via email between members for the remainder of the summer, with useful information getting documented below.
 
