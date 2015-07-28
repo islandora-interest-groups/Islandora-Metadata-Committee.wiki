@@ -1,3 +1,6 @@
+## Contents
+
+
 ## Scope
 Review, document and help develop existing or proposed tools for metadata creation, enhancement, remediation, etc. These are tools that exist outside of Islandora - for working on existing Islandora tools for metadata work, see [[this subgroup|Islandora Enhancement Features Subgroup]]
 
@@ -20,7 +23,7 @@ _Open To Everyone, just add your name and contribute_
 ## Use Cases/User Stories
 _Use the [Use Case format provided here](https://github.com/Islandora/Islandora-Fedora4-Interest-Group/wiki/Use-Case-template)_
 
-### Metadata Preparation Use Cases (draft)
+#### Metadata Preparation Use Cases (draft)
 
 | Title (Goal)  | The title or goal of your use case                            |
 --------------- |------------------------------------                           |
@@ -42,7 +45,7 @@ _Use the [Use Case format provided here](https://github.com/Islandora/Islandora-
 * Listed
 * Remarks should you want to provide them.
 
-### ETDMS Metadata Going into Islandora Scholar (taken from phone call)
+#### ETDMS Metadata Going into Islandora Scholar (taken from phone call)
 
 | Title (Goal)  | ETDMS Metadata Going into Islandora                           |
 --------------- |------------------------------------                           |
