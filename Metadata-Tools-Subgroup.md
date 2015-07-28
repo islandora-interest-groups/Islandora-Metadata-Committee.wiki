@@ -2,7 +2,7 @@
 Review, document and help develop existing or proposed tools for metadata creation, enhancement, remediation, etc. These are tools that exist outside of Islandora - for working on existing Islandora tools for metadata work, see [[this subgroup|Islandora Enhancement Features Subgroup]]
 
 ## Communication
-Starting in September, every 2 weeks there will be a face to face (online) meeting of this working group. Last Tuesday of the Month, Noon EST, link to hangout or video call service will be here. First meeting Tuesday, September 29th. 
+Starting on September 29th at Noon EST, every 2 weeks there will be a face to face (online) meeting of this working group. A link to hangout or video call service will be here. 
 Communication is via email between members for the remainder of the summer, with useful information getting documented below.
 
 ## Members
