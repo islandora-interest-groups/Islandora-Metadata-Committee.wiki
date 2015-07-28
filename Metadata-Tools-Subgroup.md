@@ -1,5 +1,5 @@
 #### Contents
-* [Scope](##Scope)
+* [Scope](## Scope)
 * [Communication](##Communication)
 * [Members](##Members)
 * [Deliverables](##Deliverables)
