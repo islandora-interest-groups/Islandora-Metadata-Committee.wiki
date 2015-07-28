@@ -22,15 +22,57 @@ _Use the [Use Case format provided here](https://github.com/Islandora/Islandora-
 
 ### Metadata Preparation Use Cases (draft)
 
+| Title (Goal)  | The title or goal of your use case                            |
+--------------- |------------------------------------                           |
+| Primary Actor | Repository architect, implementer, repository admin, user     |
+| Scope         | The scope of the project. Example: architecture, access       |
+| Level         | The priority the use case should be given; High, Medium, Low  |
+| Story         | This is a [user story](http://en.wikipedia.org/wiki/User_story).
 
+
+***
+
+**Examples**:
+* Bullet
+* Listed
+* Examples should you want to provide them.
+
+**Remarks**:
+* Bullet
+* Listed
+* Remarks should you want to provide them.
+
+### ETDMS Metadata Going into Islandora Scholar (taken from phone call)
+
+| Title (Goal)  | ETDMS Metadata Going into Islandora                           |
+--------------- |------------------------------------                           |
+| Primary Actor | Content Specialist (using ETDMS), metadata manager, repository admin     |
+| Scope         | How to handle the ETDMS to MODS transform - before with external tools, afterwards in Islandora scholar, or not transform at all?      |
+| Level         | Medium  |
+| Story         | TBD (this is just given as a use case example |
+
+***
+
+**Examples**:
+* TBD
+
+**Remarks**:
+* Taken from first working group phone call as an example of a use case
 
 ## Documentation
 _Any other general subgroup documentation should go here._
 
 ### Tools along with existing documentation and best practices list (draft)
-_Tool name -- URL -- Short Description -- Documentation URL(s) -- Best Practice URL(s)_
+_Tool name | URL | Short Description | Documentation URL(s) | Best Practice URL(s)_
+
 _This will probably be moved to another page or shared (Google?) spreadsheet at the appropriate time/length._
 
-* LODRefine -- https://github.com/sparkica/LODRefine -- OpenRefine with some Linked Open Data extensions baked in. -- Original creator/contributor no longer supporting. See DERI for documentation of some extensions: http://refine.deri.ie/ -- none as of yet
-* 
+| Tool Name | Tool URL | Short Description | Documentation URL(s) | Best Practice URL(s) |
+|-----------|----------|-------------------|----------------------|----------------------|
+| LODRefine | https://github.com/sparkica/LODRefine | OpenRefine with some Linked Open Data extensions baked in. | Original creator/contributor no longer supporting. See DERI for documentation of some extensions: http://refine.deri.ie/ | none as of yet |
+|           |          |                   |                      |                      |
+|           |          |                   |                      |                      |
+|           |          |                   |                      |                      |
+|           |          |                   |                      |                      |
+|           |          |                   |                      |                      |
 
