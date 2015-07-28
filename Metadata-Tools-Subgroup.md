@@ -15,12 +15,17 @@ _Open To Everyone, just add your name and contribute_
 ### Deliverables for September meeting
 - Survey of existing metadata workflows and tools/scripts currently being used, preparation needs
 - Collect and create use cases to help determine how to handle descriptive/other metadata going into Islandora and the various solution packs, along with clearer documentation, recommendations and crosswalks from certain tools to Islandora ingest
-- Pull together a list of tools and scripts, along with existing documentation and best practices that could help with metadata work 
+- Pull together a list of tools, along with existing documentation and best practices that could help with metadata work 
 
 ### Use Cases/User Stories
 _Use the [Use Case format provided here](https://github.com/Islandora/Islandora-Fedora4-Interest-Group/wiki/Use-Case-template)_
 
+#### Metadata Preparation Use Cases (draft)
+
+
+
 ### Documentation
 _Any other general subgroup documentation should go here._
 
+#### Tools along with existing documentation and best practices list (draft)
 
