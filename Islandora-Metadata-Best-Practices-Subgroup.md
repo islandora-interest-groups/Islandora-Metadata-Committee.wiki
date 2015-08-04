@@ -2,7 +2,7 @@
 This subgroup looks to create best practice documents for Islandora (and perhaps more broadly) Metadata work. This can include but is not limited to metadata application profiles, data dictionaries, mappings, etc.
 
 ### Communication
-To be decided at kick-off meeting on Thursday, August 6th, 1 PM EST.
+To be decided at kick-off meeting on Thursday, August 6th, 1 PM EST. Email Christina (charlow2@utk.edu) for invite to google hangout.
 Post all feedback for this group to the [Islandora Google Group](https://groups.google.com/forum/#!forum/islandora).
 
 #### Agenda for kick-off meeting
