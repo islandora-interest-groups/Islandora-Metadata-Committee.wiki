@@ -11,6 +11,10 @@ Post all feedback for this group to the [Islandora Google Group](https://groups.
 2. Decide when/how we should meet to discuss our work
 	- bi-weekly google hangouts starting in the fall? just email among members?
 3. Decide on some preliminary goals and deliverables to work on, along with a general timeframe
+	- Thoughts from Emily Toner (who can't attend first meeting):
+	- Should our initial focus be on a specific schema, or should we be thinking more broadly than that?
+	- I'd be interested in reviewing the generic solution packs in the Islandora Core and looking to see if there are any inconsistencies in terms of how the default metadata ingests and forms work. I'm thinking specifically of Islandora Scholar, which has some critical mappings written into the module code itself (leading to some problems in our specific implementation). I'm not sure if this is as much of an issue for other solution packs, but to me, creating consistency across the different sp's is the first step towards best practices.
+	- I'd be happy to work on the metadata ingest best practices or the core mappings.
 4. Review any other documentation or platforms needed to start working on those deliverables.
 	- start working on above in separate/new wiki page, GitHub markdown document, or Google document?
 
