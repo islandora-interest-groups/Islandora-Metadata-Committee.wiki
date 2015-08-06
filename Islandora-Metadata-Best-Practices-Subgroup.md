@@ -7,11 +7,8 @@ This subgroup looks to create best practice documents for Islandora (and perhaps
 Monthly meetings, starting Tuesday, September 29th at 1 PM EST, via Google Hangout (link will be provided here).
 Group discussions should occur within the documents being worked on (i.e. Google Docs) or shared via email to the members below.
 
-4. Review any other documentation or platforms needed to start working on those deliverables.
-	- start working on above in separate/new wiki page, GitHub markdown document, or Google document?
-
 ### Members
-_Open To Everyone, just add your name and contribute_
+_Open To everyone, just add your name and contribute_
 - Christina Harlow, charlow@utk.edu
 - Mike Nason, michael.nason@gmail.com
 - Chris Stanton, cstanton@metro.org
@@ -24,16 +21,21 @@ _Open To Everyone, just add your name and contribute_
 ### Deliverables
 _Put some preliminary goals for the group here_
 By the end of calendar year: 
-- have a preliminary draft of Best Practices for ingesting descriptive (DC and MODS), (to be selected) technical, and (to be selected preservation) metadata into Islandora platform(s)
+- have a preliminary draft of best practices for preparing descriptive (DC and MODS) metadata for ingest into Islandora platform(s)
+	- this should include the creation of a core Metadata Application Profile
 	- Reviewing the generic solution packs in the Islandora Core and Islandora Scholar to see if there are any inconsistencies in terms of how the default metadata ingests and forms work. Creating consistency across the different solution packs is the first step towards best practices.
+	- Focus: Creating best practices to help guide development of tools such as Islandora Forms
 	- Work to be done on this Google Document: 
-	- additionally, reviewing the work of the Hydra Technical/Preservation Metadata Working Groups for applicable/translateable best practices.
 - have a preliminary data dictionary for Islandora objects
 	- Review possibility of involving PCDM modeling in this data dictionary
 	- Work to be done on this Google Document:
 - identify, document, and update as needed core metadata mappings of use to Islandora users
 	- this work will be informed by the above, especially as regards what schema to focus on
 	- starting with DC (simple and qualified) and MODS is a good place to start for descriptive metadata
+
+Moving into the next calendar year:
+- Developing best practices for either technical or preservation metadata, perhaps in tandem
+	- Reviewing the work of the Hydra Technical/Preservation Metadata Working Groups for possibly guiding future best practices development for those areas
 
 ### Use Cases/User Stories
 _Use the [Use Case format provided here](https://github.com/Islandora/Islandora-Fedora4-Interest-Group/wiki/Use-Case-template)_
