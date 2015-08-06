@@ -19,8 +19,10 @@ _Open To everyone, just add your name and contribute_
 - Michael Bolam, mrbst20@pitt.edu
 
 ### Deliverables
+
 _Put some preliminary goals for the group here_
-By the end of calendar year: 
+
+By the end of calendar year/Phase 1: 
 - have a preliminary draft of best practices for preparing descriptive (DC and MODS) metadata for ingest into Islandora platform(s)
 	- this should include the creation of a core Metadata Application Profile
 	- Reviewing the generic solution packs in the Islandora Core and Islandora Scholar to see if there are any inconsistencies in terms of how the default metadata ingests and forms work. Creating consistency across the different solution packs is the first step towards best practices.
@@ -29,16 +31,16 @@ By the end of calendar year:
 - have a preliminary data dictionary for Islandora objects
 	- Review possibility of involving PCDM modeling in this data dictionary
 	- Work to be done on this Google Document:
-- identify, document, and update as needed core metadata mappings of use to Islandora users
+- identify, document, and update as needed core descriptive metadata mappings of use to Islandora users
 	- this work will be informed by the above, especially as regards what schema to focus on
 	- starting with DC (simple and qualified) and MODS is a good place to start for descriptive metadata
 
-Moving into the next calendar year:
+Moving into the next calendar year/Phase 2 work:
 - Developing best practices for either technical or preservation metadata, perhaps in tandem
 	- Reviewing the work of the Hydra Technical/Preservation Metadata Working Groups for possibly guiding future best practices development for those areas
 
 ### Use Cases/User Stories
-_Use the [Use Case format provided here](https://github.com/Islandora/Islandora-Fedora4-Interest-Group/wiki/Use-Case-template)_
+
 
 ### Documentation
 _Any other general subgroup documentation should go here._
