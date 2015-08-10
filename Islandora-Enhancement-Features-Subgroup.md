@@ -12,6 +12,7 @@ _Open To Everyone, just add your name and contribute_
 - Michael Bolam, mrbst20@pitt.edu
 - Jordan Fields, jfields@gcpld.org
 - Sandy Rodriguez, rodriguezsan@umkc.edu
+- Amanda Lehman, amandarl@uwyo.edu
 
 ### Deliverables
 - Review Microdata existing work - expand with commits, use cases, documentation (see below)
