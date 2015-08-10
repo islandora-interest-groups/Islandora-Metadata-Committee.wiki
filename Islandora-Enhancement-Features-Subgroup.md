@@ -10,6 +10,7 @@ _Open To Everyone, just add your name and contribute_
 - Mike Nason, michael.nason@gmail.com
 - Jennifer Eustis, jennifer.eustis@uconn.edu
 - Michael Bolam, mrbst20@pitt.edu
+- Jordan Fields, jfields@gcpld.org
 
 ### Deliverables
 - Review Microdata existing work - expand with commits, use cases, documentation (see below)
