@@ -17,6 +17,7 @@ _Open To everyone, just add your name and contribute_
 - Felicity Dykas, dykasf@missouri.edu
 - Jennifer Eustis, jennifer.eustis@uconn.edu
 - Michael Bolam, mrbst20@pitt.edu
+- Sandy Rodriguez, rodriguezsan@umkc.edu
 
 ### Deliverables
 
