@@ -18,6 +18,7 @@ _Open To everyone, just add your name and contribute_
 - Jennifer Eustis, jennifer.eustis@uconn.edu
 - Michael Bolam, mrbst20@pitt.edu
 - Sandy Rodriguez, rodriguezsan@umkc.edu
+- Kevin Clair, kevin.clair@du.edu
 
 ### Deliverables
 
