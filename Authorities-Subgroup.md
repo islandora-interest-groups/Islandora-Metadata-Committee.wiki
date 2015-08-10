@@ -11,6 +11,7 @@ _Open To Everyone, just add your name and contribute_
 - Martha Tenney, Barnard College, mtenney@barnard.edu
 - Felicity Dykas, dykasf@missouri.edu
 - Michael Bolam, mrbst20@pitt.edu
+- Kevin Clair, kevin.clair@du.edu
 
 ### Deliverables
 _Put some preliminary goals for the group here_
