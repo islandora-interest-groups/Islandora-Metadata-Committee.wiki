@@ -19,6 +19,7 @@ _Open To everyone, just add your name and contribute_
 - Michael Bolam, mrbst20@pitt.edu
 - Sandy Rodriguez, rodriguezsan@umkc.edu
 - Kevin Clair, kevin.clair@du.edu
+- Matthew Miguez, mmiguez@fsu.edu
 
 ### Deliverables
 
