@@ -9,6 +9,7 @@ _Open To Everyone, just add your name and contribute_
 - Christina Harlow, charlow@utk.edu
 - Kim Pham [@tolloid](http://twitter.com/tolloid), kim.pham@utoronto.ca
 - Nick Ruest, York University
+- Amanda Lehman, University of Wyoming, amandarl{at}uwyo.edu
 
 ### Deliverables
 _Put some preliminary goals for the group here_
