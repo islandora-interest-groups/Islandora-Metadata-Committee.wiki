@@ -4,7 +4,7 @@ This subgroup looks to create best practice documents for Islandora (and perhaps
 
 ### Communication
 
-If individual members wish to discuss documentation solely on metadata, they can schedule a meeting. The Islandora Documentation Interest Group meets once a month via Skype.
+If individual members wish to discuss documentation solely in regards metadata, they can schedule a meeting. The Islandora Documentation Interest Group meets once a month via Skype.
 
 ### Members
 _Open To everyone, just add your name and contribute_
