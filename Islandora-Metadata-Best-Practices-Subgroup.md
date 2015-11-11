@@ -1,11 +1,10 @@
 ### Scope
 
-This subgroup looks to create best practice documents for Islandora (and perhaps more broadly) metadata work. This can include but is not limited to metadata application profiles, data dictionaries, mappings, etc.
+This subgroup looks to create best practice documents for Islandora (and perhaps more broadly) metadata work. This can include but is not limited to metadata application profiles, data dictionaries, mappings, etc. The members of this group are encouraged to join the Islandora Documentation Interest Group.
 
 ### Communication
 
-Monthly meetings, starting Tuesday, September 29th at 1 PM EST, via Google Hangout (link will be provided here).
-Group discussions should occur within the documents being worked on (i.e. Google Docs) or shared via email to the members below.
+If individual members wish to discuss documentation solely on metadata, they can schedule a meeting. The Islandora Documentation Interest Group meets once a month via Skype.
 
 ### Members
 _Open To everyone, just add your name and contribute_
