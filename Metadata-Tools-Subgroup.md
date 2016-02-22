@@ -22,6 +22,7 @@ _Open To Everyone, just add your name and contribute_
 - Jennifer Eustis, jennifer.eustis@uconn.edu
 - Sandy Rodriguez, rodriguezsan@umkc.edu
 - Matthew Miguez, mmiguez@fsu.edu
+- Marcia Salmon, msalmon@yorku.ca
 
 ## Deliverables for September meeting
 - Survey of existing metadata workflows and tools/scripts currently being used, preparation needs. Work on the form is happening here, with goal of sending out for results at end of August: https://docs.google.com/forms/d/1p2wpv_ipamoIsxQnpirDuo7hP86zUiZ3nPg-KhgQbhk/edit?usp=sharing 
