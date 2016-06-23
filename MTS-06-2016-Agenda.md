@@ -1,5 +1,5 @@
 ### Metadata Tools Subgroup
-## June 2016 Agenda
+#### June 2016 Agenda
 
 1. Communication channels
 2. Meeting recurrence
