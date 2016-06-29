@@ -14,4 +14,5 @@
   * _Corpus of use-cases and documentation to guide future development_
 5. Next steps
   * _Collect documentation on [Google Drive](https://drive.google.com/folderview?id=0B4VCRlL8S2g0THhua3cwanJOYVE&usp=sharing)_
+  * _Solicit use-cases on next IMIG call_
   * _Survey shared documents (deadline TBA)_
