@@ -8,7 +8,7 @@ If individual members wish to discuss documentation solely in regards metadata, 
 
 ### Members
 _Open To everyone, just add your name and contribute_
-- Christina Harlow, charlow@utk.edu
+
 - Mike Nason, michael.nason@gmail.com
 - Chris Stanton, cstanton@metro.org
 - Martha Tenney, mtenney@barnard.edu
