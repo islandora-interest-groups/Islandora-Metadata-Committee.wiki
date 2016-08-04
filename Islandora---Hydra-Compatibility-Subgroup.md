@@ -6,8 +6,7 @@ To be decided. For now, post all feedback for this group to the [Islandora Googl
 
 ### Members
 _Open To Everyone, just add your name and contribute_
-- Christina Harlow, charlow@utk.edu
-- Nick Ruest, York University
+
 - Matthew Miguez, mmiguez@fsu.edu
 
 ### Deliverables
