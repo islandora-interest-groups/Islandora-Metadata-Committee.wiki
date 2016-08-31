@@ -16,6 +16,8 @@ Communication is via email between members for the remainder of the summer, with
 
 [June 2016 Meeting Agenda](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/wiki/MTS-06-2016-Agenda)
 
+[August 2016 Meeting Agenda](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/wiki/MTS-08-2016-Agenda)
+
 ## Members
 _Open To Everyone, just add your name and contribute_
 
