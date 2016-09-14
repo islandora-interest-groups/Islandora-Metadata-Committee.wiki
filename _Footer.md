@@ -1,1 +1,1 @@
-Questions about this wiki? You can email Christina - charlow2@utk.edu, open up an issue on this GitHub repository, or bring them up at the next Islandora Metadata Group meeting. 
+ 
