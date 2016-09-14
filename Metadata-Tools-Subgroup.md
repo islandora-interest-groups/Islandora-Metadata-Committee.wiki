@@ -26,8 +26,9 @@ Meetings are held every 4-5 weeks, schedule depending. Meetings are organized wi
 
 ### Next meeting & agenda
 
-* [September scheduling poll](http://example.org)
-* [September 2016 Meeting Agenda](http://example.org)
+* Next meeting: **Thursday, September 29. 11am-12pm EDT**
+* [September 2016 Meeting Agenda](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/wiki/MTS-09-2016-Agenda)
+* ~[September scheduling poll](http://example.org)~ _closed_
 
 ### Previous meeting notes
 
@@ -49,7 +50,7 @@ _Open To Everyone, just add your name and contribute_
 ### Metadata tools survey
 _Deadline: TBD_
 
-Link to _in process_ survey: https://docs.google.com/forms/d/1p2wpv_ipamoIsxQnpirDuo7hP86zUiZ3nPg-KhgQbhk/edit?ts=57c6d6a4
+Link to survey: https://docs.google.com/forms/d/e/1FAIpQLScM0vZvoHtK-l-saMOBz4FuvM5b4j7P66qq1r0g6nEqgLWLzw/viewform
 
 ### Metadata documentation/best practices
 _Deadline: TBD_
