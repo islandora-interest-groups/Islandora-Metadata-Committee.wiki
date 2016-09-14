@@ -1,12 +1,12 @@
 #### Contents
-* [Purpose](https://github.com/mrmiguez/Islandora-Metadata-Interest-Group/wiki/Metadata-Tools-Subgroup#purpose)
-* [Outcomes](https://github.com/mrmiguez/Islandora-Metadata-Interest-Group/wiki/Metadata-Tools-Subgroup#outcomes)
-* [Meetings](https://github.com/mrmiguez/Islandora-Metadata-Interest-Group/wiki/Metadata-Tools-Subgroup#meetings)
-    * [Next meeting & agenda](https://github.com/mrmiguez/Islandora-Metadata-Interest-Group/wiki/Metadata-Tools-Subgroup#next-meeting--agenda)
+* [Purpose](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/wiki/Metadata-Tools-Subgroup#purpose)
+* [Outcomes](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/wiki/Metadata-Tools-Subgroup#outcomes)
+* [Meetings](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/wiki/Metadata-Tools-Subgroup#meetings)
+    * [Next meeting & agenda](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/wiki/Metadata-Tools-Subgroup#next-meeting--agenda)
     * Previous meeting notes
     * Membership
-* [Projects](https://github.com/mrmiguez/Islandora-Metadata-Interest-Group/wiki/Metadata-Tools-Subgroup#projects)
-* [Acknowledgements](https://github.com/mrmiguez/Islandora-Metadata-Interest-Group/wiki/Metadata-Tools-Subgroup#acknowledgements)
+* [Projects](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/wiki/Metadata-Tools-Subgroup#projects)
+* [Acknowledgements](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/wiki/Metadata-Tools-Subgroup#acknowledgements)
 
 ## Purpose
 Review, document and help develop existing or proposed tools for metadata creation, enhancement, remediation, etc. These are tools that exist outside of Islandora - for working on existing Islandora tools for metadata work, see [[this subgroup|Islandora Enhancement Features Subgroup]].
