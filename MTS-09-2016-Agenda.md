@@ -2,4 +2,5 @@
 #### September 2016 Agenda
 
 _in process_
-**Review Metadata Tools survey results-CS**
+
+1. **Review Metadata Tools survey results-CS**
