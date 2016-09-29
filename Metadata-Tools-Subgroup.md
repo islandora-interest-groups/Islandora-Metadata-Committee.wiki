@@ -28,6 +28,7 @@ Meetings are held every 4-5 weeks, schedule depending. Meetings are organized wi
 
 * Next meeting: **Thursday, September 29. 11am-12pm EDT**
 * [September 2016 Meeting Agenda](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/wiki/MTS-09-2016-Agenda)
+* Link to meeting: https://hangouts.google.com/call/nffram5qzbfpjfmqfbxde4gcime
 * ~~[September scheduling poll](http://example.org)~~ _closed_
 
 ### Previous meeting notes
