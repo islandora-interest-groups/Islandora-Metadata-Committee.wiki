@@ -7,4 +7,4 @@ _in process_
 
 2. **Survey shared documentation/best practices**
 
-3. 2. **Survey submitted use cases**
+3. **Survey submitted use cases**
