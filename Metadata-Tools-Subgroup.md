@@ -26,8 +26,8 @@ Meetings are held every 4-5 weeks, schedule depending. Meetings are organized wi
 
 ### Next meeting & agenda
 
-* Next meeting: _Poll for October meeting planned_
-* ~~[September scheduling poll](http://example.org)~~ _closed_
+* Next meeting: _Polling_
+* [October scheduling poll](http://doodle.com/poll/ymqm936s463pvypq)
 
 ### Previous meeting notes
 
