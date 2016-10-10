@@ -26,14 +26,15 @@ Meetings are held every 4-5 weeks, schedule depending. Meetings are organized wi
 
 ### Next meeting & agenda
 
-* Next meeting: _Polling_
-* [October scheduling poll](http://doodle.com/poll/ymqm936s463pvypq)
+* Next meeting: October 26, 3-4 EDT
+* [October 2016 Meeting Agenda](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/wiki/MTS-10-2016-Agenda)
+* ~~[October scheduling poll](http://doodle.com/poll/ymqm936s463pvypq)~~ _closed_
 
 ### Previous meeting notes
 
 * [June 2016 Meeting notes](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/wiki/MTS-06-2016-Agenda)
 * [August 2016 Meeting notes](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/wiki/MTS-08-2016-Agenda)
-* [September 2016 Meeting Agenda](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/wiki/MTS-09-2016-Agenda)
+* [September 2016 Meeting notes](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/wiki/MTS-09-2016-Agenda)
 
 ### Membership
 _Open To Everyone, just add your name and contribute_
