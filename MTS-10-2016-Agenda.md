@@ -9,7 +9,7 @@ _Next steps:_
     * _Will investigate what needs to be added to help people evaluate and select forms._
   * _What's our role in selecting projects for development work, and connecting with developers?_
     * _Probably the responsibility of the larger group_
-    * _MM synthesize survey results into a report. IMIG_
+    * _MM synthesize survey results into a report for IMIG_
   * _OpenRefine/XML forms_
     * _OpenRefine workaround to the limits of the XML forms_
     * _Need to surface process for new Islandora users_
