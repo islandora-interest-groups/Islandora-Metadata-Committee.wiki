@@ -34,7 +34,7 @@ Meetings are held every 4-5 weeks, schedule depending. Meetings are organized wi
 * [June 2016 Meeting notes](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/wiki/MTS-06-2016-Agenda)
 * [August 2016 Meeting notes](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/wiki/MTS-08-2016-Agenda)
 * [September 2016 Meeting notes](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/wiki/MTS-09-2016-Agenda)
-* [October 2016 Meeting Agenda](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/wiki/MTS-10-2016-Agenda)
+* [October 2016 Meeting notes](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/wiki/MTS-10-2016-Agenda)
 
 ### Membership
 _Open To Everyone, just add your name and contribute_
@@ -49,9 +49,11 @@ _Open To Everyone, just add your name and contribute_
 ## Projects
 
 ### Metadata tools survey
-_Deadline: TBD_
+_Complete_
 
 Link to survey: https://docs.google.com/forms/d/e/1FAIpQLScM0vZvoHtK-l-saMOBz4FuvM5b4j7P66qq1r0g6nEqgLWLzw/viewform
+Link to results: https://docs.google.com/forms/d/1p2wpv_ipamoIsxQnpirDuo7hP86zUiZ3nPg-KhgQbhk/edit#responses
+Link to Report on Survey Results: _forthcoming_
 
 ### Metadata documentation/best practices
 _Deadline: TBD_
