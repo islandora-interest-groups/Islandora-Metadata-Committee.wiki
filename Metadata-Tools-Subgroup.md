@@ -51,9 +51,9 @@ _Open To Everyone, just add your name and contribute_
 ### Metadata tools survey
 _Complete_
 
-Link to survey: https://docs.google.com/forms/d/e/1FAIpQLScM0vZvoHtK-l-saMOBz4FuvM5b4j7P66qq1r0g6nEqgLWLzw/viewform
-Link to results: https://docs.google.com/forms/d/1p2wpv_ipamoIsxQnpirDuo7hP86zUiZ3nPg-KhgQbhk/edit#responses
-Link to Report on Survey Results: _forthcoming_
+* Link to survey: https://docs.google.com/forms/d/e/1FAIpQLScM0vZvoHtK-l-saMOBz4FuvM5b4j7P66qq1r0g6nEqgLWLzw/viewform
+* Link to results: https://docs.google.com/forms/d/1p2wpv_ipamoIsxQnpirDuo7hP86zUiZ3nPg-KhgQbhk/edit#responses
+* Link to Report on Survey Results: _forthcoming_
 
 ### Metadata documentation/best practices
 _Deadline: TBD_
