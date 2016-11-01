@@ -27,7 +27,7 @@ Meetings are held every 4-5 weeks, schedule depending. Meetings are organized wi
 ### Next meeting & agenda
 
 * Next meeting: ~~October 26, 3-4 EDT~~ _finished_
-* [November scheduling poll]() _forthcoming_
+* [November scheduling poll](http://doodle.com/poll/n93axp5uyxpse9ma)
 
 ### Previous meeting notes
 
