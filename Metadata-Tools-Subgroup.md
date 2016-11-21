@@ -27,6 +27,7 @@ Meetings are held every 4-5 weeks, schedule depending. Meetings are organized wi
 ### Next meeting & agenda
 
 * Next meeting: December 2nd, 11am-12pm EST
+* [December 2016 Meeting agenda](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/wiki/MTS-12-2016-Agenda)
 * ~~[November scheduling poll](http://doodle.com/poll/n93axp5uyxpse9ma)~~ _closed_
 
 ### Previous meeting notes
