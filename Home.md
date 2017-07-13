@@ -8,7 +8,7 @@ The MIG also has several working group. We invite any Islandora Metadata Group m
 If you would like to propose a new subgroup, please email one of the conveners of the Islandora Metadata Group - [emails are at the top of the README document for this GitHub repository](https://github.com/Islandora/Islandora-Metadata-Interest-Group). Alternatively, you are invited to bring up the proposal at one of the Islandora Metadata Interest Group monthly calls - more information on these calls also on that README document.
 
 ## [Main Working Page of the MIG](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/wiki/MIG-MODS-to-RDF-Resources)
-- Includes Links and/or information on Resources and homework
+- Includes Links and/or information on Resources and homework. [Go to page](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/wiki/MIG-MODS-to-RDF-Resources)
 
 ## Subgroups/Working Groups:
 - [[Metadata Tools|Metadata Tools Subgroup]]
