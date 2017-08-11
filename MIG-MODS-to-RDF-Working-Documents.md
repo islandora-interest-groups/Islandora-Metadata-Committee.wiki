@@ -8,3 +8,6 @@
 * [RDF11-PRIMER](https://www.w3.org/TR/2014/NOTE-rdf11-primer-20140225/)  
 * [Samvera's MODS to RDF pages](https://wiki.duraspace.org/display/hydra/MODS+and+RDF+Descriptive+Metadata+Subgroup)  
 * [Islandora MIG Survey](https://docs.google.com/forms/d/e/1FAIpQLSeyhaNWq-uxGzNI3ndqdrCVOyyn05C1ZNMXaOw41_P_ZDtF_Q/viewform)
+
+# Sample Options for mapping display and discussion:
+* [Samvera accessCondition spreadsheet displayed as a list in Trello](https://trello.com/b/J6ciWrqa/sample-mods-rdf-mapping-tool)
