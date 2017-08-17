@@ -7,7 +7,8 @@
 * [RDF11-CONCEPTS](https://www.w3.org/TR/rdf11-concepts/)  
 * [RDF11-PRIMER](https://www.w3.org/TR/2014/NOTE-rdf11-primer-20140225/)  
 * [Samvera's MODS to RDF pages](https://wiki.duraspace.org/display/hydra/MODS+and+RDF+Descriptive+Metadata+Subgroup)  
-* [Islandora MIG Survey](https://docs.google.com/forms/d/e/1FAIpQLSeyhaNWq-uxGzNI3ndqdrCVOyyn05C1ZNMXaOw41_P_ZDtF_Q/viewform)
+* [Islandora MIG Survey](https://docs.google.com/forms/d/e/1FAIpQLSeyhaNWq-uxGzNI3ndqdrCVOyyn05C1ZNMXaOw41_P_ZDtF_Q/viewform)  
+* [A Complex Web: Upgrading to Linked Data in Digital Repositories](https://cdr.lib.unc.edu/record/uuid:b9f3c557-2974-4e36-8da6-f8eec6bbbef8)
 
 
 # Sample Options for mapping display and discussion:
