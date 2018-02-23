@@ -16,3 +16,4 @@
 
 # Products
 * Collection of Islandora Institutions MODS - [Google Drive Folder for MODS drops.](https://drive.google.com/drive/u/1/folders/0BzZjDmH6f51aeVBxT241aHRnbUk?ths=true) Remember to "Add to My Drive" if you want to find it via your drive.  
+* Trello Board - [Sample MODS-RDF Mapping Discussion](https://trello.com/b/J6ciWrqa). We're using Trello as a group-working space to discuss options for mapping MODS at the element level.
