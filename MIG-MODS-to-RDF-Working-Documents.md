@@ -13,6 +13,7 @@
 
 # Sample Options for mapping display and discussion:
 * [DCTerms Mapping and other links on Trello](https://trello.com/b/J6ciWrqa/sample-mods-rdf-mapping-tool)
+* [Sprint Requests Related to Mapping](https://docs.google.com/document/d/1ZBzkGJ-t-c224S9aHRUZmTKHJzbPGJbmzBrzF2h66Y8)
 
 # Products
 * Collection of Islandora Institutions MODS - [Google Drive Folder for MODS drops.](https://drive.google.com/drive/u/1/folders/0BzZjDmH6f51aeVBxT241aHRnbUk?ths=true) Remember to "Add to My Drive" if you want to find it via your drive.  
